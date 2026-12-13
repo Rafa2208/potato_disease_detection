@@ -177,8 +177,5 @@ Open **http://127.0.0.1:5000** in your browser.
 - Chawla, N. V., et al. (2002). *SMOTE: Synthetic Minority Over-sampling Technique.* JAIR.
 - [PyTorch](https://pytorch.org/docs/stable/), [scikit-learn](https://scikit-learn.org/stable/) and [imbalanced-learn](https://imbalanced-learn.org/stable/) documentation
 
-## Author
 
-**Rafa** (MSDS24R013), Machine Learning (MSDS 202), Department of Computer Science (DS)  
-GitHub: [Rafa2208](https://github.com/Rafa2208)
 
